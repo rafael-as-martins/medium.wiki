@@ -1,1 +1,1 @@
-Welcome to the medium wiki!
+Welcome to the medium wiki!!
